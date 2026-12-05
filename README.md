@@ -1,5 +1,7 @@
 # CausalTwin
 
+**Live demo:** https://causaltwin.up.railway.app (the first load takes about 30 seconds)
+
 Most predictive maintenance tools tell you a machine is about to fail. This project tries to answer the next question: what should you actually change to stop it?
 
 It looks at a machine's sensor data, works out which readings really cause failures and which ones just happen to move along with them, and then lets you test a fix on a software copy of the machine before you touch the real one.
@@ -94,7 +96,7 @@ tests/test_pipeline.py     end-to-end tests
 
 ## Deploying
 
-The live version is hosted on [Railway](https://railway.com). To deploy your own copy:
+The live version is hosted on [Railway](https://railway.com) at https://causaltwin.up.railway.app. To deploy your own copy:
 
 1. Fork or push this repo to your GitHub account.
 2. In Railway, create a new project and choose **Deploy from GitHub repo**.
