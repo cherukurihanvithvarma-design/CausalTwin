@@ -1,1 +1,1 @@
-web: python -m streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+web: python -m streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true --theme.base light --theme.primaryColor '#0E6F66' --theme.backgroundColor '#F2F4F1' --theme.secondaryBackgroundColor '#E6EAE5' --theme.textColor '#17231F' --theme.borderColor '#DCE1DC' --theme.baseRadius 0.6rem --client.toolbarMode minimal --browser.gatherUsageStats false
