@@ -96,19 +96,20 @@ tests/test_pipeline.py     end-to-end tests
 
 ## Deploying
 
-The live version is hosted on [Railway](https://railway.com) at https://causaltwin.up.railway.app. To deploy your own copy:
+**See it live:** https://causaltwin.up.railway.app
 
-1. Fork or push this repo to your GitHub account.
+It's hosted on [Railway](https://railway.com). To host your own copy:
+
+1. Push this repo to your GitHub account.
 2. In Railway, create a new project and choose **Deploy from GitHub repo**.
-3. Railway installs everything from `requirements.txt` and uses Python 3.10 from `.python-version`.
-4. Under **Settings → Deploy**, set the custom start command:
+3. Under **Settings → Deploy**, set the start command:
 
    ```
-   python -m streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true --theme.base light --theme.primaryColor '#0E6F66' --theme.backgroundColor '#F2F4F1' --theme.secondaryBackgroundColor '#E6EAE5' --theme.textColor '#17231F' --theme.borderColor '#DCE1DC' --theme.baseRadius 0.6rem --client.toolbarMode minimal --browser.gatherUsageStats false
+   python -m streamlit run app.py --server.port $PORT --server.address 0.0.0.0
    ```
 
-   The `--server` options are required so Railway can reach the app. The `--theme` options only set the colours.
-5. Optionally set the healthcheck path to `/_stcore/health`.
-6. Under **Settings → Networking**, click **Generate Domain** to get a public link.
+To run it locally instead:
 
-The first visit after a deploy takes about 25 seconds while the analysis runs. Each visitor gets their own live feed.
+```
+python -m streamlit run app.py
+```
